@@ -4,7 +4,7 @@
 
 Final project for **Lab in Data Analysis (course 62010)**, Braude College of Engineering.
 
-**Authors:** _bashar ibrahim_, _lama khateeb_
+**Authors:** Bashar Ibrahim, Lama Khateeb
 
 ## Overview
 
@@ -92,15 +92,15 @@ Run the notebook top to bottom (Kernel > Restart & Run All).
 3. Data transformation
 4. Merging with World Bank data
 5. Exploration
-6. Visualization
-7. Aggregation
-8. Insights and conclusions
+6. Answering the research questions (visualization)
+7. Aggregation and time series
+8. Insights, limitations and summary
 
 ## AI use disclosure
 
 As required by the course, we disclose our use of AI tools:
 
 - **Tool:** Claude (Anthropic).
-- **Used for:** setting up the repository structure and README; writing the analysis notebook (`notebooks/emdat_eda.ipynb`) end to end: cleaning, transformation, the World Bank merge, the imputation and outlier steps (following the helper functions and style of lectures 1-6), all charts in `figures/`, and a first draft of the findings and limitations text; finding an openly licensed copy of the World Bank data; _add further uses here (for example slides)_.
-- **Not used for:** _describe the parts done entirely by the team_.
+- **Used for:** setting up the repository structure and README; writing the analysis notebook (`notebooks/emdat_eda.ipynb`) end to end: cleaning, transformation, the World Bank merge, the imputation and outlier steps (following the helper functions and style of lectures 1-6), all charts in `figures/`, and a first draft of the findings and limitations text; finding an openly licensed copy of the World Bank data.
+- **Not used for:** choosing the topic and the dataset (approved by the lecturer), downloading the EM-DAT data, and presenting the project. We ran the notebook ourselves and reviewed every result before using it.
 - All analysis, results and conclusions were checked and are owned by the authors.
