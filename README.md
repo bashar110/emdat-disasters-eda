@@ -4,8 +4,6 @@ Final project for **Lab in Data Analysis (course 62010)**, Braude College of Eng
 
 **Authors:** _bashar ibrahim_, _lama khateeb_
 
-**Presentation date:** _25/01/2027 or 01/02/2027_
-
 ## Overview
 
 This project explores the international disasters database **EM-DAT** (about 17,000 events) and links it to
