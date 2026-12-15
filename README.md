@@ -2,7 +2,7 @@
 
 Final project for **Lab in Data Analysis (course 62010)**, Braude College of Engineering.
 
-**Authors:** _Student 1_, _Student 2_
+**Authors:** _bashar ibrahim_, _lama khateeb_
 
 **Presentation date:** _25/01/2027 or 01/02/2027_
 
