@@ -47,7 +47,7 @@ download the file (free registration). The World Bank data is openly licensed an
 
 1. **The rise in disasters is mostly a rise in reporting.** Records grew ×3.2 between 1950-1999 and 2000-2025, but events with 100+ deaths only ×1.4; since 2000 natural events per year are roughly flat.
 2. **Deadliest ≠ costliest.** Drought, earthquakes and storms kill the most people (1960-2025); storms, floods and earthquakes cause the most reported damage.
-3. **Wealth protects lives.** In the poorest quartile of countries 19.8% of natural disasters kill 100+ people, vs 6.0% in the richest (Spearman ρ = −0.37 between GDP per capita and deaths).
+3. **Wealth protects lives.** In the poorest quartile of countries 19.8% of natural disasters kill 100+ people, vs 6.0% in the richest (Spearman ρ = −0.37 between GDP per capita and deaths). An independent-samples t-test on log deaths confirms it (t = 30.0, p < 0.001): a typical disaster kills about 4 times more people in the poorest countries.
 4. **Absolute vs per capita:** Asia has the most deaths, Africa the most deaths per inhabitant; Haiti leads large countries per capita.
 5. **Seasonality** with a mirror between hemispheres for storms and floods; earthquakes are flat.
 6. **Fewer deaths, more damage:** median deaths per natural disaster fell from 56 (1960s) to 10 (2020s); median reported damage rose from US$52 M to US$233 M (constant dollars).
